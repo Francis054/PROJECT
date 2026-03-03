@@ -1,0 +1,1 @@
+Create a form that allows a user to enter their name. When the name is submitted, it should be displayed in a table on the page. Include two buttons: one to sort the names in ascending order (A–Z) and another to sort the names in descending order (Z–A). When each button is clicked, the table should update to reflect the selected sorting order.

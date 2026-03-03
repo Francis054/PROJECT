@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind Setup</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-[#0a0a0a] text-white">
+
+  <!-- Navigation Bar -->
+  <nav class="flex justify-between mt-4 px-6">
+    <div class="flex items-center gap-2">
+      <div class="w-5 h-5 "><img src="./icons/Menu_48px.png" alt="menu icon"></div>
+      <div><strong>Menu</strong></div>
+    </div>
+
+    <div class="flex items-center gap-4">
+      <div
+        class="flex items-center gap-1 border-1 border-gray-500 rounded-md px-3 py-1 hover:bg-[rgb(23,23,23)] cursor-pointer">
+        <img src="./icons/github_48px.png" alt="github icon" class="w-5 h-5">
+        <h4>106k</h4>
+      </div>
+      <div
+        class="flex items-center gap-1 border-1 border-gray-500 rounded-md px-3 py-1 hover:bg-[rgb(23,23,23)] cursor-pointer">
+        <img src="./icons/waning_crescent_48px.png" alt="toggle dark and light mode" class="w-5 h-5">
+      </div>
+      <div><button class="bg-white text-black px-3 py-1 rounded-xl"><strong>+</strong> New</button></div>
+    </div>
+  </nav>
+
+  <article class="flex flex-col items-center gap-4 mt-10">
+    <div class="flex items-center gap-1 border-1
+       border-gray-500 rounded-xl px-3
+       py-1 bg-[rgb(23,23,23)] text-[0.8rem]
+       cursor-pointer"><strong>RTL Support -></strong></div>
+
+    <div class="mt-[-1rem]">
+      <h1 class="text-3xl"> <strong>The Foundation for <br>your Design System</strong></h1>
+    </div>
+
+    <div>
+      <p class=" px-10 max-w-2xl mx-auto text-center">A set of beautifully designed components that you can customize,
+        extend, and
+        build on. Start here then make it your own. Open Source. Open Code.</p>
+    </div>
+
+    <div class="flex gap-4">
+      <div><button class="bg-white text-black px-3 py-1 rounded-xl">Get Started</button></div>
+      <div><button class="bg-black text-white px-3 py-1 rounded-xl hover:bg-[rgb(23,23,23)]">View Component</button></div>
+    </div>
+  </article>
+
+  <!-- image for only mobile view -->
+   <div class="mt-8"><img src="./dashboard-01-dark.webp" alt="dashboard image"></div>
+</body>
+
+</html>

@@ -1,0 +1,341 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #000000;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    overflow: visible;
+}
+
+.layout-container {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "header header header"
+        "aside main main";
+}
+
+/* Header Styles */
+header {
+    grid-area: header;
+    background-color: #000000;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 5px 18px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    overflow: hidden;
+}
+
+.main_header_section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.logo_section {
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.menu_logo {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.youtube_logo {
+    width: 35px;
+    height: 35px;
+    cursor: pointer;
+}
+
+.search_section {
+    display: flex;
+    align-items: center;
+}
+
+.search_bar {
+    display: flex;
+    align-items: center;
+}
+
+.search_icon {
+    width: 35px;
+    height: 25px;
+    background-color: #333;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+    padding: 8px;
+    cursor: pointer;
+}
+
+.search_icon img {
+    width: 100%;
+    height: 100%;
+}
+
+.search_section input[type="text"] {
+    width: 100%;
+    height: 40px;
+    border: 1px solid #333;
+    background-color: inherit;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+    box-sizing: border-box;
+    color: #fff;
+}
+
+.voice_recorder {
+    width: 25px;
+    height: 25px;
+    margin-left: 15px;
+    background-color: #333;
+    border-radius: 50%;
+    padding: 5px;
+    cursor: pointer;
+}
+
+.user_actions_section {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user_actions_section button {
+    background-color: #333;
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.user_actions_section button h4 {
+    margin: 0 5px;
+    font-weight: 700;
+}
+
+.user_picture {
+    width: 40px;
+    height: 40px;
+    border-radius: 85%;
+    cursor: pointer;
+}
+
+.header-video-suggestion {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 5px;
+}
+
+.header-video-suggestion div button {
+    border: none;
+    color: rgba(255, 255, 255, 0.897);
+    align-items: center;
+    cursor: pointer;
+    min-width: 80px;
+    height: 30px;
+    background-color: #333;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+/* End of Header Styles */
+/* Aside and Main Styles */
+aside {
+    grid-area: aside;
+    background-color: inherit#333;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    padding: 0 20px;
+    grid-area: aside;
+    overflow-y: auto;
+    overflow-x: hidden;
+    height: calc(100vh - 60px);
+}
+
+.bg-side-long {
+    display: block;
+}
+
+.bg-side-short {
+    display: none;
+}
+
+.sidebar_item_closed {
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+    align-items: start;
+
+    padding-left: 20px;
+    width: 90%;
+}
+
+.sidebar_item_closed h6 {
+    font-weight: 500;
+    font-size: 12px;
+}
+
+.sidebar_item_closed img {
+    width: 25px;
+    height: 25px;
+    margin-bottom: -20px;
+}
+
+.sidebar_item_open {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    gap: 15px;
+    margin-left: 10px;
+    padding-left: 5px;
+    width: 90%;
+}
+
+.sidebar_item_last {
+    border-bottom: #333 1px solid;
+}
+
+.sidebar_item_open img {
+    width: 25px;
+    height: 25px;
+}
+
+.sidebar_item_open h3 {
+    margin: 0;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.sidebar_item_open:active {
+    background-color: #555;
+    border-radius: 10px;
+    width: 90%;
+}
+
+.sidebar_item_open:hover {
+    background-color: #444;
+    border-radius: 10px;
+    width: 90%;
+}
+
+.sidebar_item_open .channel_icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.h4_you h4 {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* End of Aside and Main Styles */
+/* Main Content Styles */
+main {
+    display: flex;
+    flex-direction: column;
+    grid-area: main;
+    background-color: #f4f4f4;
+    width: 100%;
+    overflow: hidden;
+}
+
+.header-video-suggestion {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 10px;
+    margin-bottom: 5px;
+    margin-top: 10px;
+    max-height: 20px;
+}
+
+.header-video-suggestion div button {
+    border: none;
+    color: rgba(0, 0, 0, 0.897);
+    align-items: center;
+    cursor: pointer;
+    min-width: 80px;
+    height: 30px;
+    background-color: #e0e0e0;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.video_gallery_section {
+    display: flex;
+    margin-top: 20px;
+}
+
+.video_item {
+    display: flex;
+    flex-direction: column;
+    margin: 10px;
+}
+
+.video_thumbnail-parent {
+    width: 450px;
+    height: 250px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.video_thumbnail {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.video_info {
+    display: flex;
+    margin-top: 8px;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.channel_icon_small {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.channel_icon_small-title{
+    display: flex;
+}
+
+/* End of Main Content Styles */
+
+aside::-webkit-scrollbar,
+main::-webkit-scrollbar {
+    width: 7.5px;
+}
+
+aside::-webkit-scrollbar-thumb,
+main::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+}
+
+aside:hover::-webkit-scrollbar-thumb,
+main:hover::-webkit-scrollbar-thumb {
+    background-color: rgba(255, 255, 255, 0.6);
+}
